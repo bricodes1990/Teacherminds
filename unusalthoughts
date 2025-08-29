@@ -1,0 +1,10 @@
+classroomscreen-clone-us/
+├── README.md
+├── LICENSE            # e.g., MIT
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── app.js
+└── assets/
+    └── icons/
